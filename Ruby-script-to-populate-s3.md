@@ -1,6 +1,5 @@
-A ruby script to populate s3.
-
 **Prerequisites**
+- S3 Website http://docs.aws.amazon.com/AmazonS3/latest/dev/WebsiteHosting.html
 - AWS CLI https://aws.amazon.com/cli/
 - AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, and AWS_DEFAULT_REGION must be defined in the environment
 
