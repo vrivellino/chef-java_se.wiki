@@ -6,11 +6,11 @@ A ruby script to populate s3.
 
 ```ruby
 VERSION=8u60
-BUILD=27
+BUILD=b27
 jdks=("jdk-$VERSION-macosx-x64.dmg" "jdk-$VERSION-windows-i586.exe" "jdk-$VERSION-linux-x64.tar.gz" )
 for jdk in "${jdks[@]}"
 do
-  curl --create-dirs -L --retry 2 --retry-delay 2 --cookie "oraclelicense=accept-securebackup-cookie;gpw_e24=http://edelivery.oracle.com" http://download.oracle.com/otn-pub/java/jdk/$VERSION-b$BUILD/$jdk -o $jdk --connect-timeout 30
+  curl --create-dirs -L --retry 2 --retry-delay 2 --cookie "oraclelicense=accept-securebackup-cookie;gpw_e24=http://edelivery.oracle.com" http://download.oracle.com/otn-pub/java/jdk/$VERSION-$BUILD/$jdk -o $jdk --connect-timeout 30
   aws s3 cp $jdk s3://mybucket/java --grants read=uri=http://acs.amazonaws.com/groups/global/AllUsers
 done
 ```
