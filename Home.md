@@ -7,7 +7,7 @@ A ruby script to populate s3.
 ```ruby
 VERSION=8u60
 BUILD=b27
-jdks=("jdk-$VERSION-macosx-x64.dmg" "jdk-$VERSION-windows-i586.exe" "jdk-$VERSION-linux-x64.tar.gz" )
+jdks=("jdk-$VERSION-macosx-x64.dmg" "jdk-$VERSION-windows-x64.exe"  "jdk-$VERSION-windows-i586.exe" "jdk-$VERSION-linux-x64.tar.gz" "jdk-$VERSION-linux-i586.tar.gz" )
 for jdk in "${jdks[@]}"
 do
   curl --create-dirs -L --retry 2 --retry-delay 2 --cookie "oraclelicense=accept-securebackup-cookie;gpw_e24=http://edelivery.oracle.com" http://download.oracle.com/otn-pub/java/jdk/$VERSION-$BUILD/$jdk -o $jdk --connect-timeout 30
