@@ -2,8 +2,8 @@ Downloads JDKs from Oracle and pushes them with read permissions to a S3 bucket 
 
 **Prerequisites**
 - [S3 Static Website Hosting](http://docs.aws.amazon.com/AmazonS3/latest/dev/WebsiteHosting.html)
-- [AWS CLI](https://aws.amazon.com/cli/)
-- AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, and AWS_DEFAULT_REGION must be defined in the environment
+- [AWS CLI](https://aws.amazon.com/cli/) 
+- AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, and AWS_DEFAULT_REGION must be [defined](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html)
 
 ```ruby
 VERSION=8u60
