@@ -7,8 +7,8 @@ Downloads JDKs from Oracle and pushes them with read permissions to a S3 bucket 
 AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, and AWS_DEFAULT_REGION 
 
 ```ruby
-VERSION=8u66
-BUILD=b17
+VERSION=8u71
+BUILD=b15
 jdks=("jdk-$VERSION-macosx-x64.dmg" "jdk-$VERSION-windows-x64.exe"  "jdk-$VERSION-windows-i586.exe" "jdk-$VERSION-linux-x64.tar.gz" "jdk-$VERSION-linux-i586.tar.gz" )
 for jdk in "${jdks[@]}"
 do
