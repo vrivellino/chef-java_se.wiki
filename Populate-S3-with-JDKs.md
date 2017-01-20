@@ -8,8 +8,8 @@ AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, and AWS_DEFAULT_REGION
 
 Script for versions 8u121 or higher:
 ```ruby
-VERSION=8u71
-BUILD=b15
+VERSION=8u121
+BUILD=b13
 HASH=e9e7ea248e2c4826b92b3f075a80e441  # NOTE: Hash added in 8u121 update
 jdks=("jdk-$VERSION-macosx-x64.dmg" "jdk-$VERSION-windows-x64.exe"  "jdk-$VERSION-windows-i586.exe" "jdk-$VERSION-linux-x64.tar.gz" "jdk-$VERSION-linux-i586.tar.gz" )
 for jdk in "${jdks[@]}"
