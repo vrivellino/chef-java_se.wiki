@@ -6,11 +6,11 @@ Downloads JDKs from Oracle and pushes them with read permissions to a S3 bucket 
 - [Configured](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#cli-quick-configuration)
 AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, and AWS_DEFAULT_REGION 
 
-Script for 8u121 or higher:
+Script for 8u121 or higher (Hash added in 8u121 update):
 ```ruby
 VERSION=8u121
 BUILD=b13
-HASH=e9e7ea248e2c4826b92b3f075a80e441  # NOTE: Hash added in 8u121 update
+HASH=e9e7ea248e2c4826b92b3f075a80e441
 jdks=("jdk-$VERSION-macosx-x64.dmg" "jdk-$VERSION-windows-x64.exe"  "jdk-$VERSION-windows-i586.exe" "jdk-$VERSION-linux-x64.tar.gz" "jdk-$VERSION-linux-i586.tar.gz" )
 for jdk in "${jdks[@]}"
 do
@@ -22,7 +22,7 @@ done
 Script for 8u112 or earlier:
 ```ruby
 VERSION=8u112
-BUILD=b14
+BUILD=b15
 jdks=("jdk-$VERSION-macosx-x64.dmg" "jdk-$VERSION-windows-x64.exe"  "jdk-$VERSION-windows-i586.exe" "jdk-$VERSION-linux-x64.tar.gz" "jdk-$VERSION-linux-i586.tar.gz" )
 for jdk in "${jdks[@]}"
 do
