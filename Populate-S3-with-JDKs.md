@@ -6,7 +6,7 @@ Downloads JDKs from Oracle and pushes them with read permissions to a S3 bucket 
 - [Configured](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#cli-quick-configuration)
 AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, and AWS_DEFAULT_REGION 
 
-Script for versions 8u121 or higher:
+Script for 8u121 or higher:
 ```ruby
 VERSION=8u121
 BUILD=b13
@@ -19,10 +19,10 @@ do
 done
 ```
 
-Script for versions prior to 8u121:
+Script for 8u112 or earlier:
 ```ruby
-VERSION=8u71
-BUILD=b15
+VERSION=8u112
+BUILD=b14
 jdks=("jdk-$VERSION-macosx-x64.dmg" "jdk-$VERSION-windows-x64.exe"  "jdk-$VERSION-windows-i586.exe" "jdk-$VERSION-linux-x64.tar.gz" "jdk-$VERSION-linux-i586.tar.gz" )
 for jdk in "${jdks[@]}"
 do
