@@ -5,7 +5,6 @@ Downloads JDK from Oracle and pushes them with read permissions to a S3 bucket t
 - [AWS CLI](https://aws.amazon.com/cli/) 
 - [AWS CLI Configured](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#cli-quick-configuration) 
 
-http://download.oracle.com/otn-pub/java/jdk/9.0.1+11/jdk-9.0.1_linux-x64_bin.tar.gz
 ## Script to download JDK 9
 ```ruby
 VERSION=9.0.1
